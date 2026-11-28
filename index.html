@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es-AR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recetario de Fiestas Argentino · Este 24, vos también brindás</title>
+<meta name="description" content="19 recetas argentinas de Fiestas que se hacen con anticipación y un cronograma día por día para no pasar la Nochebuena en la cocina. + 4 bonos.">
+<meta property="og:title" content="Recetario de Fiestas Argentino">
+<meta property="og:description" content="La comida lista antes y vos sentada a la mesa con tu familia.">
+<meta property="og:image" content="g1-mesa.webp">
+<link rel="preload" as="image" href="g1-mesa.webp">
+<!-- Meta Pixel Code -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1067012453091775');fbq('track','PageView');fbq('track','ViewContent',{value:5000,currency:'ARS',content_name:'Recetario de Fiestas Argentino'});</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1067012453091775&ev=PageView&noscript=1" alt=""></noscript>
+<!-- End Meta Pixel Code -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zkpudt37vi");</script>
+<style>/* SISTEMA DE DISEÑO · Recetario de Fiestas
+   - Rojo (--c1): botones, precios, acentos. Verde (--c2): bloques oscuros, barra fija, tildes.
+   - --bg fondo general crema; --bg2 secciones alternadas; --ok verde de "retorno"/confianza.
+   - Títulos con --f-tit (serif del sistema); texto con --f-txt (sans del sistema).
+   Para cambiar un color en toda la página, se cambia acá y se vuelve a correr build.py. */
+:root{
+  --c1:#B3362E; --c1-osc:#8F2A23; --c2:#2E5E45; --c2-osc:#234A36; --oro:#C98F2B;
+  --bg:#FBF6EE; --bg2:#F3E9DA; --blanco:#FFFFFF;
+  --txt:#2B2420; --txt2:#6E6259; --borde:#E5D8C6; --ok:#2E7D4F;
+  --f-tit: Georgia, "Times New Roman", serif;
+  --f-txt: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --t-xs:14px; --t-s:16px; --t-m:18px; --t-l:22px; --t-xl:28px; --t-xxl:32px; --t-precio:44px;
+  --e1:8px; --e2:16px; --e3:24px; --e4:32px; --e5:48px; --e6:64px;
+  --radio:14px; --radio-s:8px;
+  --sombra:0 4px 18px rgba(60,40,20,.10);
+  --ancho:1080px; --margen:20px;
+}
+@media (min-width:860px){ :root{ --t-xl:36px; --t-xxl:44px; --t-precio:52px; --margen:32px; } }
+
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--f-txt);font-size:var(--t-s);line-height:1.55;padding-bottom:84px;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+h1,h2{font-family:var(--f-tit);line-height:1.15;margin:0 0 var(--e2)}
+h1{font-size:26px}
+@media(min-width:860px){h1{font-size:var(--t-xl)}} h2{font-size:var(--t-l);text-align:center}
+@media(min-width:860px){h2{font-size:var(--t-xl)}}
+p{margin:0 0 var(--e2)}
+.wrap{max-width:var(--ancho);margin:0 auto;padding:0 var(--margen)}
+.angosto{max-width:720px}
+.sec{padding:var(--e5) 0} .alt{background:var(--bg2)}
+.centro{text-align:center}
+.aviso{display:block;background:var(--c2);color:#fff;text-align:center;font-size:var(--t-xs);font-weight:600;padding:10px var(--margen);text-decoration:none}
+@media(min-width:860px){.aviso{position:sticky;top:0;z-index:20}}
+/* botones */
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;background:var(--c1);color:#fff;font-weight:700;font-size:var(--t-m);text-decoration:none;border-radius:var(--radio);padding:14px var(--e3);box-shadow:0 4px 0 var(--c1-osc);margin:var(--e3) 0 var(--e2);text-align:center}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--c1-osc)}
+.btn-chico{width:auto;min-height:48px;margin:0;font-size:var(--t-s);padding:10px 22px}
+/* héroe */
+.hero{padding:var(--e2) 0 var(--e5)}
+.hero-grid{display:grid;gap:var(--e3)}
+@media(min-width:860px){.hero-grid{grid-template-columns:1fr 1fr;gap:var(--e5);align-items:start}}
+.galeria #g-main{border-radius:var(--radio);background:#e9e1d4;aspect-ratio:16/11;object-fit:cover;width:100%}
+@media(min-width:860px){.galeria #g-main{aspect-ratio:1/1}}
+.miniaturas{display:flex;gap:var(--e1);margin-top:var(--e1);overflow-x:auto}
+.mini{border:2px solid transparent;border-radius:var(--radio-s);padding:0;background:none;cursor:pointer;flex:none}
+.mini img{width:48px;height:48px;object-fit:cover;border-radius:6px}
+.mini.activa{border-color:var(--c1)}
+.etiqueta{display:inline-block;font-size:13px!important;background:var(--blanco);border:1px solid var(--borde);border-radius:99px;font-size:var(--t-xs);font-weight:600;color:var(--c2);padding:4px 12px;margin-bottom:var(--e2)}
+.sub{font-size:var(--t-m);color:var(--txt2)}
+.precio-fila{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.precio-fila s{color:var(--txt2);font-size:var(--t-m)}
+.precio-fila strong{font-family:var(--f-tit);font-size:36px;color:var(--c1);line-height:1}
+.precio-fila.grande strong{font-size:var(--t-precio)}
+.precio-fila.grande{justify-content:center}
+.pill{background:var(--c1);color:#fff;font-weight:700;font-size:var(--t-xs);border-radius:99px;padding:4px 10px}
+.retorno{color:var(--ok);font-weight:600;margin:var(--e1) 0 0}
+.tildes{list-style:none;padding:0;margin:0 0 var(--e2);font-size:15px;color:var(--txt2)}
+.tildes li{padding-left:24px;position:relative;margin-bottom:4px}
+.tildes li:before,.lista-ok li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:700}
+.wa{display:inline-block;color:var(--c2);font-weight:600;font-size:15px}
+/* ocasiones */
+.ocasiones{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:var(--e3)}
+@media(min-width:860px){.ocasiones{grid-template-columns:repeat(4,1fr)}}
+.oc{background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio);padding:var(--e2)}
+.oc span{font-size:26px;display:block} .oc b{display:block;font-family:var(--f-tit);font-size:var(--t-m);margin:4px 0}
+.oc p{font-size:15px;color:var(--txt2);margin:0}
+.cierre-sec{text-align:center;font-family:var(--f-tit);font-size:var(--t-m);margin:var(--e3) 0 0}
+/* semana */
+.oscuro{background:var(--c2);color:#fff} .oscuro h2{color:#fff}
+.semana{list-style:none;padding:0;margin:var(--e3) 0}
+.semana li{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.08);border-radius:var(--radio-s);padding:12px var(--e2);margin-bottom:8px}
+.semana b{font-family:var(--f-tit);font-size:var(--t-m);color:var(--oro)}
+.remate{font-family:var(--f-tit);font-size:var(--t-l)}
+/* carrusel */
+.carrusel{display:flex;gap:var(--e2);overflow-x:auto;scroll-snap-type:x mandatory;padding:var(--e2) 4px;-webkit-overflow-scrolling:touch}
+.carrusel figure{flex:0 0 72%;max-width:300px;scroll-snap-align:center;margin:0}
+.carrusel img{border-radius:var(--radio-s);box-shadow:var(--sombra);background:#e9e1d4}
+figcaption{font-size:var(--t-xs);color:var(--txt2);text-align:center;margin-top:var(--e1)}
+.desliza{text-align:center;font-size:var(--t-xs);color:var(--txt2);margin:var(--e1) 0 0}
+/* listas */
+.lista-ok{list-style:none;padding:0;margin:var(--e3) 0 0}
+.lista-ok li{position:relative;padding-left:28px;margin-bottom:12px}
+/* bonos */
+.bonos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:var(--e3)}
+@media(min-width:860px){.bonos{grid-template-columns:repeat(4,1fr)}}
+.bono{background:var(--blanco);border:2px dashed var(--oro);border-radius:var(--radio);padding:10px;text-align:center}
+.bono img{border-radius:var(--radio-s);aspect-ratio:1/1;object-fit:cover;background:#e9e1d4}
+.bono small{display:block;color:var(--c1);font-weight:700;margin-top:8px;font-size:var(--t-xs)}
+.bono b{font-size:15px;line-height:1.3;display:block}
+/* quién soy */
+.quien{display:grid;gap:var(--e3);justify-items:center}
+.quien h2{text-align:left}
+@media(min-width:860px){.quien{grid-template-columns:200px 1fr;align-items:start}}
+.foto-vero{width:160px;height:160px;border-radius:50%;object-fit:cover;background:#e2d6c4;display:flex;align-items:center;justify-content:center;color:var(--txt2);font-size:var(--t-xs);overflow:hidden}
+/* oferta */
+.caja{background:var(--blanco);border:3px solid var(--c1);border-radius:var(--radio);padding:var(--e3);box-shadow:var(--sombra)}
+.caja img{border-radius:var(--radio-s);margin-bottom:var(--e2)}
+.mini-txt{text-align:center;font-size:var(--t-xs);color:var(--txt2);margin:0}
+.caja .retorno{text-align:center}
+/* faq */
+details{background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio-s);margin-bottom:10px;padding:0 var(--e2)}
+summary{cursor:pointer;font-weight:700;padding:14px 24px 14px 0;list-style:none;position:relative;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";position:absolute;right:4px;top:20px;width:9px;height:9px;border-right:2px solid var(--c1);border-bottom:2px solid var(--c1);transform:rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:rotate(-135deg);top:24px}
+details p{color:var(--txt2)}
+/* pie */
+.pie{background:var(--txt);color:#cfc5ba;font-size:var(--t-xs);padding:var(--e4) 0;text-align:center}
+.pie a{color:#fff}
+/* barra fija */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--c2);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px var(--margen);padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.barra-txt b{display:block;font-size:15px} .barra-txt span{font-size:var(--t-s);font-weight:700}
+.barra-txt s{opacity:.7;font-weight:400;font-size:var(--t-xs)}
+</style>
+</head><body>
+
+<!-- 01-aviso -->
+<a class="aviso" href="https://emartmarketingdigital-gm.winnerfy.app/checkout/recetario-de-fiestas-argentino" data-buy>🎄 Recetario de Fiestas + 4 bonos a solo $5.000</a>
+<!-- /01-aviso -->
+
+<!-- 02-hero -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="galeria">
+      <img id="g-main" src="g1-mesa.webp" alt="Mesa de Nochebuena en el patio con vitel toné, pan dulce, budín y una fuente de clericó" width="720" height="720">
+      <div class="miniaturas">
+        <button class="mini activa" data-src="g1-mesa.webp" data-alt="Mesa de Nochebuena en el patio"><img src="g1-mesa.webp" alt="" width="72" height="72"></button>
+        <button class="mini" data-src="g2-vitel.webp" data-alt="Vitel toné y matambre arrollado caseros"><img src="g2-vitel.webp" alt="" width="72" height="72" loading="lazy"></button>
+        <button class="mini" data-src="g3-mockup.webp" data-alt="El recetario y los 4 bonos"><img src="g3-mockup.webp" alt="" width="72" height="72" loading="lazy"></button>
+        <button class="mini" data-src="g4-dulces.webp" data-alt="Pan dulce, budín, garrapiñada y turrón caseros"><img src="g4-dulces.webp" alt="" width="72" height="72" loading="lazy"></button>
+        <button class="mini" data-src="g5-chocotorta.webp" data-alt="Chocotorta y fuente de clericó"><img src="g5-chocotorta.webp" alt="" width="72" height="72" loading="lazy"></button>
+      </div>
+    </div>
+    <div class="hero-txt">
+      <p class="etiqueta">Recetario en PDF + 4 bonos · Te llega al mail</p>
+      <h1>Este 24, la comida lista antes y vos sentada a la mesa con tu familia</h1>
+      <p class="sub">19 recetas argentinas de Fiestas que se hacen con anticipación y un cronograma día por día para no pasar la Nochebuena en la cocina.</p>
+      <div class="precio-fila"><s>$10.000</s><strong>$5.000</strong><span class="pill">50% OFF</span></div>
+      <p class="retorno">Un solo pago · Te sirve para el 24, el 31 y Reyes</p>
+      <a class="btn" href="https://emartmarketingdigital-gm.winnerfy.app/checkout/recetario-de-fiestas-argentino" data-buy>Quiero mi recetario</a>
+      <ul class="tildes">
+        <li>Te llega al mail en minutos, en PDF</li>
+        <li>Pago seguro con Mercado Pago o tarjeta, en pesos</li>
+        <li>Pasos simples, sin experiencia</li>
+      </ul>
+      <a class="wa" href="https://wa.me/543404491732?text=Hola%20Vero%2C%20tengo%20una%20consulta%20sobre%20el%20Recetario%20de%20Fiestas">¿Dudas? Escribime por WhatsApp</a>
+    </div>
+  </div>
+</header>
+<!-- /02-hero -->
+
+<!-- 03-ocasiones -->
+<section class="sec alt">
+  <div class="wrap">
+    <h2>Te acompaña en todas las Fiestas</h2>
+    <div class="ocasiones">
+      <div class="oc"><span>🎄</span><b>Nochebuena</b><p>Vitel toné, matambre, rusa, pionono y la bandeja del brindis.</p></div>
+      <div class="oc"><span>🥂</span><b>Año Nuevo</b><p>Un menú distinto para el 31, con su propio cronograma.</p></div>
+      <div class="oc"><span>👑</span><b>Reyes</b><p>La rosca con crema pastelera para el desayuno del 6.</p></div>
+      <div class="oc"><span>🎁</span><b>Todo diciembre</b><p>Pan dulce y budines caseros para regalar o vender.</p></div>
+    </div>
+    <p class="cierre-sec">Un recetario, toda la temporada.</p>
+  </div>
+</section>
+<!-- /03-ocasiones -->
+
+<!-- 04-semana -->
+<section class="sec oscuro">
+  <div class="wrap angosto">
+    <h2>Así queda tu semana</h2>
+    <p class="centro">El secreto es simple: casi toda la mesa de Fiestas queda más rica si la hacés antes.</p>
+    <ol class="semana">
+      <li><b>17 al 20</b><span>Pan dulce, budines, turrón y garrapiñada. Van a la lata.</span></li>
+      <li><b>22</b><span>Matambre, lengua y el peceto del vitel toné.</span></li>
+      <li><b>23</b><span>Armás fuentes, pionono, chocotorta y la tarta.</span></li>
+      <li><b>24</b><span>Solo mezclás, armás y servís. A las 19:30 te bañás y te cambiás.</span></li>
+    </ol>
+    <p class="centro remate">El 24 a la noche, vos también brindás.</p>
+    <a class="btn" href="https://emartmarketingdigital-gm.winnerfy.app/checkout/recetario-de-fiestas-argentino" data-buy>Quiero mi recetario</a>
+  </div>
+</section>
+<!-- /04-semana -->
+
+<!-- 05-por-dentro -->
+<section class="sec">
+  <div class="wrap">
+    <h2>Mirá cómo es por dentro</h2>
+    <div class="carrusel">
+      <figure><img src="p1-cronograma.webp" alt="Página del cronograma del 17 al 24 de diciembre" width="520" height="736" loading="lazy"><figcaption>El cronograma día por día</figcaption></figure>
+      <figure><img src="p2-vitel.webp" alt="Página de la receta de vitel toné" width="520" height="736" loading="lazy"><figcaption>Cada receta dice cuándo se hace</figcaption></figure>
+      <figure><img src="p3-receta.webp" alt="Página de la receta del budín navideño" width="520" height="736" loading="lazy"><figcaption>Cantidades y pasos simples</figcaption></figure>
+      <figure><img src="p4-cantidades.webp" alt="Página de la tabla de cantidades según invitados" width="520" height="736" loading="lazy"><figcaption>Bonus: cuánto hacer según cuántos son</figcaption></figure>
+    </div>
+    <p class="desliza">Deslizá para ver más páginas →</p>
+  </div>
+</section>
+<!-- /05-por-dentro -->
+
+<!-- 06-aprendes -->
+<section class="sec alt">
+  <div class="wrap angosto">
+    <h2>Qué vas a encontrar</h2>
+    <ul class="lista-ok">
+      <li>Cómo armar el menú completo con una fórmula simple, sin que falte ni sobre.</li>
+      <li>Qué cocinar cada día, del 17 al 24, para llegar a la cena con todo hecho.</li>
+      <li>Los clásicos de siempre: vitel toné, matambre, lengua, pionono, rusa, torta de miga y más.</li>
+      <li>Los dulces caseros: pan dulce, budines, turrón, garrapiñada y mantecol.</li>
+      <li>Postres fríos sin horno: chocotorta, torta helada y ensalada de frutas.</li>
+      <li>Qué aguanta el calor y qué no, para que nada se eche a perder en la mesa.</li>
+    </ul>
+    <a class="btn" href="https://emartmarketingdigital-gm.winnerfy.app/checkout/recetario-de-fiestas-argentino" data-buy>Quiero mi recetario</a>
+  </div>
+</section>
+<!-- /06-aprendes -->
+
+<!-- 07-bonos -->
+<section class="sec">
+  <div class="wrap">
+    <h2>Y te llevás 4 bonos</h2>
+    <div class="bonos">
+      <div class="bono"><img src="b1-compras.webp" alt="Bolsa de compras con verduras" width="480" height="480" loading="lazy"><small>Bono 1</small><b>Lista de compras imprimible</b></div>
+      <div class="bono"><img src="b2-tabla.webp" alt="Tabla de cantidades por invitados" width="480" height="480" loading="lazy"><small>Bono 2</small><b>Tabla de cantidades, de 6 a 30 personas</b></div>
+      <div class="bono"><img src="b3-pandulce.webp" alt="Panes dulces envueltos para regalar" width="480" height="480" loading="lazy"><small>Bono 3</small><b>Pan dulce y budines para vender</b></div>
+      <div class="bono"><img src="b4-rosca.webp" alt="Rosca de Reyes casera" width="480" height="480" loading="lazy"><small>Bono 4</small><b>Año Nuevo y Rosca de Reyes</b></div>
+    </div>
+  </div>
+</section>
+<!-- /07-bonos -->
+
+<!-- 08-quien-soy -->
+<section class="sec alt">
+  <div class="wrap angosto quien">
+    <img class="foto-vero" src="vero.webp" alt="Vero, autora del Recetario de Fiestas" width="160" height="160" loading="lazy">
+    <div>
+      <h2>Hola, soy Vero 👋</h2>
+      <p>Armo guías de cocina prácticas, pensadas para la vida real.</p>
+      <p>Este recetario nació de una idea simple: la mesa argentina de Fiestas es casi toda comida fría, y casi toda queda más rica si la hacés antes.</p>
+      <p>Por eso cada receta dice qué día se prepara, y todo encaja en un cronograma para que el 24 no te agarre en la cocina.</p>
+      <p>Si tenés dudas antes de comprar, escribime por WhatsApp y te respondo yo.</p>
+    </div>
+  </div>
+</section>
+<!-- /08-quien-soy -->
+
+<!-- 09-oferta -->
+<section class="sec" id="oferta">
+  <div class="wrap angosto">
+    <div class="caja">
+      <img src="g3-mockup.webp" alt="El Recetario de Fiestas y sus 4 bonos" width="900" height="900" loading="lazy">
+      <h2>Recetario de Fiestas Argentino</h2>
+      <ul class="lista-ok">
+        <li><b>El recetario:</b> 19 recetas + el cronograma del 17 al 24</li>
+        <li><b>Bono 1:</b> Lista de compras imprimible</li>
+        <li><b>Bono 2:</b> Tabla de cantidades</li>
+        <li><b>Bono 3:</b> Pan dulce y budines para vender</li>
+        <li><b>Bono 4:</b> Año Nuevo y Rosca de Reyes</li>
+      </ul>
+      <div class="precio-fila grande"><s>$10.000</s><strong>$5.000</strong><span class="pill">50% OFF</span></div>
+      <p class="retorno">Un solo pago · Te sirve para el 24, el 31 y Reyes</p>
+      <a class="btn" href="https://emartmarketingdigital-gm.winnerfy.app/checkout/recetario-de-fiestas-argentino" data-buy>Quiero mi recetario</a>
+      <p class="mini-txt">Pago seguro · Mercado Pago, tarjeta de crédito o débito</p>
+    </div>
+  </div>
+</section>
+<!-- /09-oferta -->
+
+<!-- 10-faq -->
+<section class="sec alt">
+  <div class="wrap angosto">
+    <h2>Preguntas frecuentes</h2>
+    <details open><summary>¿Cómo lo recibo?</summary><p>Es digital: son 5 archivos PDF (el recetario y los 4 bonos). Apenas pagás te llega un mail con el acceso para descargarlos. Si no lo ves, revisá spam o escribime por WhatsApp.</p></details>
+    <details><summary>¿Sirve si no cocino mucho?</summary><p>Sí. Son las recetas de siempre, con cantidades exactas y pasos simples. Cada una dice qué día se hace, así no tenés que pensar el orden.</p></details>
+    <details><summary>¿Para cuántas personas son las recetas?</summary><p>Cada receta rinde para 8 a 12 personas. Con la tabla de cantidades del bonus calculás cuánto hacer si son entre 6 y 30.</p></details>
+    <details><summary>¿Cómo pago?</summary><p>En pesos, con Mercado Pago o con tarjeta de crédito o débito. El recetario te llega al mail apenas se acredita el pago.</p></details>
+    <details><summary>¿Lo puedo imprimir?</summary><p>Sí. Lo podés leer en el celu o imprimir. La lista de compras está pensada para llevarla al súper.</p></details>
+  </div>
+</section>
+<!-- /10-faq -->
+
+<!-- 11-pie -->
+<footer class="pie">
+  <div class="wrap">
+    <p>© 2026 Recetario de Fiestas Argentino · Vero</p>
+    <p>Producto digital para uso personal. Los resultados dependen de tus ingredientes, tu horno y tus tiempos.</p>
+    <p><a href="https://wa.me/543404491732">Contacto por WhatsApp</a></p>
+  </div>
+</footer>
+<!-- /11-pie -->
+
+<!-- 12-barra -->
+<div class="barra">
+  <div class="barra-txt"><b>Recetario de Fiestas</b><span><s>$10.000</s> $5.000</span></div>
+  <a class="btn btn-chico" href="https://emartmarketingdigital-gm.winnerfy.app/checkout/recetario-de-fiestas-argentino" data-buy>Comprar</a>
+</div>
+<!-- /12-barra -->
+
+<script>
+document.querySelectorAll('.mini').forEach(function(b){b.addEventListener('click',function(){var m=document.getElementById('g-main');m.src=b.dataset.src;m.alt=b.dataset.alt;document.querySelectorAll('.mini').forEach(function(x){x.classList.remove('activa')});b.classList.add('activa');});});
+document.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq){fbq('track','InitiateCheckout',{value:5000,currency:'ARS',content_name:'Recetario de Fiestas Argentino'});}});});
+</script>
+</body></html>
